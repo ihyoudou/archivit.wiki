@@ -1,0 +1,1 @@
+Administrator can access administrator UI by visiting `https://yourarchivitinstance.example/admin`
